@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Forest sits in your stack — PCS / Creacard</title>
+<meta name="description" content="Operational architecture: where Forest sits in the PCS / Creacard stack.">
+<style>
+  :root{ --cream:#F6F5EE; --ink:#262D1E; --muted:#6E6E63; }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+  }
+  .wrap{ width:100%; max-width:1000px; }
+  svg{ width:100%; height:auto; display:block; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <svg viewBox="0 0 960 780" xmlns="http://www.w3.org/2000/svg" role="img" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+      <title>Where Forest sits in the PCS / Creacard stack</title>
+      <desc>Layered architecture: suppliers at the bottom, Creacard in-house systems (multiple back-offices being unified) above them, Forest orchestration layer in the middle closing the gaps, and teams plus AI agents on top.</desc>
+      <defs>
+        <marker id="ah" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+          <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3F5B1E" stroke-width="1.6"/>
+        </marker>
+      </defs>
+
+      <rect x="0" y="0" width="960" height="780" rx="14" fill="#F6F5EE"/>
+
+      <text x="40" y="40" font-size="23" font-weight="800" fill="#262D1E">Where Forest sits in your stack</text>
+      <text x="40" y="60" font-size="11" letter-spacing="1.5" fill="#6E6E63">PCS / CREACARD — OPERATIONAL ARCHITECTURE</text>
+
+      <text x="40" y="84" font-size="10" font-weight="700" letter-spacing="1.5" fill="#3F5B1E">RUNS OPERATIONS</text>
+
+      <rect x="40" y="92" width="420" height="100" rx="9" fill="#ffffff" stroke="#DEDCD2" stroke-width="1.5"/>
+      <text x="58" y="116" font-size="11" font-weight="700" letter-spacing="1" fill="#3F5B1E">YOUR TEAMS</text>
+      <g font-size="11" font-weight="700" fill="#262D1E">
+        <rect x="56" y="130" width="124" height="44" rx="7" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="118" y="156" text-anchor="middle">Banking Ops</text>
+        <rect x="190" y="130" width="124" height="44" rx="7" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="252" y="156" text-anchor="middle">Compliance</text>
+        <rect x="324" y="130" width="120" height="44" rx="7" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="384" y="151" text-anchor="middle">Support</text>
+        <text x="384" y="165" text-anchor="middle" font-size="8.5" font-weight="400" fill="#6E6E63">Salesforce</text>
+      </g>
+
+      <rect x="500" y="92" width="420" height="100" rx="9" fill="#ffffff" stroke="#DEDCD2" stroke-width="1.5"/>
+      <text x="518" y="116" font-size="11" font-weight="700" letter-spacing="1" fill="#3F5B1E">AI AGENTS</text>
+      <g fill="#262D1E">
+        <rect x="516" y="130" width="191" height="44" rx="7" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="611" y="150" text-anchor="middle" font-size="11" font-weight="700">3rd-party agents</text>
+        <text x="611" y="165" text-anchor="middle" font-size="8.5" fill="#6E6E63">e.g. Sphinx in Dotfile</text>
+        <rect x="717" y="130" width="191" height="44" rx="7" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="812" y="150" text-anchor="middle" font-size="11" font-weight="700">Custom agents</text>
+        <text x="812" y="165" text-anchor="middle" font-size="8.5" fill="#6E6E63">Anthropic / Google</text>
+      </g>
+
+      <line x1="250" y1="194" x2="250" y2="216" stroke="#3F5B1E" stroke-width="1.6" marker-end="url(#ah)"/>
+      <line x1="710" y1="194" x2="710" y2="216" stroke="#3F5B1E" stroke-width="1.6" marker-end="url(#ah)"/>
+
+      <rect x="40" y="220" width="880" height="150" rx="12" fill="#3F5B1E"/>
+      <rect x="40" y="220" width="8" height="150" fill="#DFF437"/>
+      <text x="66" y="252" font-size="22" font-weight="800" letter-spacing="1" fill="#DFF437">FOREST</text>
+      <text x="180" y="252" font-size="11" fill="#EAF3DD">orchestration layer · installed on your infra · never sees your data</text>
+      <g>
+        <rect x="66" y="268" width="199" height="84" rx="8" fill="#2B3D17"/>
+        <text x="80" y="288" font-size="8.5" font-weight="700" letter-spacing="1" fill="#DFF437">PROCESS</text>
+        <text x="80" y="312" font-size="12" font-weight="700" fill="#F6F5EE">360° operational</text>
+        <text x="80" y="329" font-size="12" font-weight="700" fill="#F6F5EE">processes</text>
+        <rect x="275" y="268" width="199" height="84" rx="8" fill="#2B3D17"/>
+        <text x="289" y="288" font-size="8.5" font-weight="700" letter-spacing="1" fill="#DFF437">AUTOMATION</text>
+        <text x="289" y="312" font-size="12" font-weight="700" fill="#F6F5EE">No tech dependency</text>
+        <text x="289" y="329" font-size="12" font-weight="700" fill="#F6F5EE">for ops</text>
+        <rect x="484" y="268" width="199" height="84" rx="8" fill="#2B3D17"/>
+        <text x="498" y="288" font-size="8.5" font-weight="700" letter-spacing="1" fill="#DFF437">AGENTS</text>
+        <text x="498" y="312" font-size="12" font-weight="700" fill="#F6F5EE">Exposed via</text>
+        <text x="498" y="329" font-size="12" font-weight="700" fill="#F6F5EE">MCP server</text>
+        <rect x="693" y="268" width="199" height="84" rx="8" fill="#2B3D17"/>
+        <text x="707" y="288" font-size="8.5" font-weight="700" letter-spacing="1" fill="#DFF437">UNIFY</text>
+        <text x="707" y="312" font-size="12" font-weight="700" fill="#F6F5EE">One layer over</text>
+        <text x="707" y="329" font-size="12" font-weight="700" fill="#F6F5EE">every supplier</text>
+      </g>
+
+      <rect x="40" y="378" width="880" height="92" rx="10" fill="#DFF437"/>
+      <text x="60" y="400" font-size="9" font-weight="700" letter-spacing="1" fill="#262D1E">WHERE FOREST PLUGS IN — CLOSES THE GAPS, DOES NOT REPLACE WHAT WORKS</text>
+      <g font-size="9.5" font-weight="700" fill="#262D1E">
+        <rect x="60" y="408" width="202" height="30" rx="6" fill="#ffffff" stroke="#3F5B1E"/>
+        <text x="161" y="427" text-anchor="middle">Unify the multiple back-offices</text>
+        <rect x="272" y="408" width="202" height="30" rx="6" fill="#ffffff" stroke="#3F5B1E"/>
+        <text x="373" y="427" text-anchor="middle">Add the missing KYB layer</text>
+        <rect x="484" y="408" width="202" height="30" rx="6" fill="#ffffff" stroke="#3F5B1E"/>
+        <text x="585" y="427" text-anchor="middle">Ops · Support · Compliance in one</text>
+        <rect x="696" y="408" width="202" height="30" rx="6" fill="#ffffff" stroke="#3F5B1E"/>
+        <text x="797" y="427" text-anchor="middle">Expose processes to agents</text>
+      </g>
+      <text x="60" y="458" font-size="10.5" font-style="italic" fill="#262D1E">Forest sits on top of what you built. It closes the gaps, it does not replace your back-office.</text>
+
+      <line x1="480" y1="472" x2="480" y2="490" stroke="#3F5B1E" stroke-width="1.6" marker-end="url(#ah)"/>
+
+      <rect x="40" y="494" width="880" height="104" rx="9" fill="#ffffff" stroke="#DEDCD2" stroke-width="1.5"/>
+      <rect x="40" y="494" width="6" height="104" rx="3" fill="#DFF437"/>
+      <text x="64" y="518" font-size="10" font-weight="700" letter-spacing="1" fill="#3F5B1E">CREACARD · IN-HOUSE SYSTEMS (TODAY)</text>
+      <text x="64" y="540" font-size="13" font-weight="700" fill="#262D1E">Middleware + multiple back-offices, being unified</text>
+      <text x="64" y="557" font-size="10" fill="#6E6E63">Golden source for the transactional core</text>
+      <g font-size="10.5" font-weight="700" fill="#262D1E">
+        <rect x="64" y="566" width="120" height="24" rx="12" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="124" y="582" text-anchor="middle">Onboarding</text>
+        <rect x="196" y="566" width="230" height="24" rx="12" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="311" y="582" text-anchor="middle">RTF · card auth / settlement</text>
+        <rect x="438" y="566" width="90" height="24" rx="12" fill="#F6F5EE" stroke="#DEDCD2"/>
+        <text x="483" y="582" text-anchor="middle">SEPA</text>
+      </g>
+
+      <line x1="480" y1="598" x2="480" y2="616" stroke="#3F5B1E" stroke-width="1.6" marker-end="url(#ah)"/>
+
+      <text x="40" y="634" font-size="10" font-weight="700" letter-spacing="1.5" fill="#3F5B1E">SUPPLIERS / SOURCES OF TRUTH</text>
+      <g>
+        <rect x="40" y="642" width="208" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="144" y="666" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">Mambu</text>
+        <text x="144" y="683" text-anchor="middle" font-size="9" fill="#5A5A50">Core banking / ledger</text>
+        <rect x="264" y="642" width="208" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="368" y="666" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">Monavex · Episode 6</text>
+        <text x="368" y="683" text-anchor="middle" font-size="9" fill="#5A5A50">Card issuing</text>
+        <rect x="488" y="642" width="208" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="592" y="666" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">SSP</text>
+        <text x="592" y="683" text-anchor="middle" font-size="9" fill="#5A5A50">IBAN / accounts</text>
+        <rect x="712" y="642" width="208" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="816" y="666" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">Marble</text>
+        <text x="816" y="683" text-anchor="middle" font-size="9" fill="#5A5A50">Transaction monitoring</text>
+        <rect x="40" y="704" width="282" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="181" y="728" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">Onfido</text>
+        <text x="181" y="745" text-anchor="middle" font-size="9" fill="#5A5A50">KYC · migration in progress</text>
+        <rect x="339" y="704" width="282" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="480" y="728" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">AML Factory</text>
+        <text x="480" y="745" text-anchor="middle" font-size="9" fill="#5A5A50">AML scoring · finalizing</text>
+        <rect x="638" y="704" width="282" height="54" rx="8" fill="#DEDCD2"/>
+        <text x="779" y="728" text-anchor="middle" font-size="12" font-weight="800" fill="#262D1E">Endorse</text>
+        <text x="779" y="745" text-anchor="middle" font-size="9" fill="#5A5A50">KYB · in discussion</text>
+      </g>
+    </svg>
+  </div>
+</body>
+</html>
